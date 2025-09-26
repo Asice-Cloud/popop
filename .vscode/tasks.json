@@ -1,0 +1,16 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Start ASCII Art Web Server",
+			"type": "shell",
+			"command": "/home/asice-cloud/projects/Yesfiles/po/.venv/bin/python",
+			"args": [
+				"web_app.py"
+			],
+			"isBackground": true,
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}
